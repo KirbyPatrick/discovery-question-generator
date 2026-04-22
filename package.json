@@ -1,0 +1,26 @@
+{
+  "name": "discovery-question-generator",
+  "version": "1.0.0",
+  "description": "An AI-powered discovery question generator that helps Optimizely AEs and SAs run better first calls using tailored questions, cross-sell signals, and Sandler-informed coaching.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KirbyPatrick/discovery-question-generator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KirbyPatrick/discovery-question-generator/issues"
+  },
+  "homepage": "https://github.com/KirbyPatrick/discovery-question-generator#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.90.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
